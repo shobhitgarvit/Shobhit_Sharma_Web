@@ -201,8 +201,8 @@ body { font-size: 17px; line-height: 1.75; }
 .professor-caption strong{font-size:17px;font-weight:700;color:#10243a}
 .professor-caption span{font-size:12px;line-height:1.5;color:#64748b}
 .professor-caption span:first-of-type{font-weight:600;color:#34465b}
-.professor-caption a{font-size:13px;font-weight:700;color:#946b3d;margin-top:8px;text-decoration:underline;text-underline-offset:3px}
-.professor-caption a:hover{color:#10243a}
+.professor-profile .professor-caption a{font-size:13px;font-weight:700;color:#10243a !important;margin-top:8px;text-decoration:underline;text-decoration-color:#946b3d;text-underline-offset:3px;display:inline-block}
+.professor-profile .professor-caption a:hover{color:#946b3d !important}
 
 
 
