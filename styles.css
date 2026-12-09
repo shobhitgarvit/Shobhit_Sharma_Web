@@ -194,4 +194,16 @@ body { font-size: 17px; line-height: 1.75; }
 .nav-links a[href="#about"] { font-size: 17px; font-weight: 700; }
 
 /* Professor profile below the main photograph */
-.professor-profile{width:100%;display:flex;flex-direction:column;align-items:center;text-align:center;padding:24px 15px 10px}.professor-divider{width:65%;height:1px;background:rgba(16,36,58,.18);margin-bottom:22px}.professor-photo{width:112px;height:112px;object-fit:cover;object-position:center top;border-radius:50%;border:3px solid #fff;box-shadow:0 4px 16px rgba(16,36,58,.15);margin-bottom:12px}.professor-caption{display:flex;flex-direction:column;align-items:center;gap:4px}.professor-caption strong{font-size:17px;font-weight:700;color:#10243a}.professor-caption span{font-size:12px;line-height:1.5;color:#64748b}.professor-caption span:first-of-type{font-weight:600;color:#34465b}
+.professor-profile{width:100%;display:flex;flex-direction:column;align-items:center;text-align:center;padding:24px 15px 10px}
+.professor-divider{width:65%;height:1px;background:rgba(16,36,58,.18);margin-bottom:22px}
+.professor-photo{width:112px;height:112px;object-fit:cover;object-position:center top;border-radius:50%;border:3px solid #fff;box-shadow:0 4px 16px rgba(16,36,58,.15);margin-bottom:12px}
+.professor-caption{display:flex;flex-direction:column;align-items:center;gap:4px}
+.professor-caption strong{font-size:17px;font-weight:700;color:#10243a}
+.professor-caption span{font-size:12px;line-height:1.5;color:#64748b}
+.professor-caption span:first-of-type{font-weight:600;color:#34465b}
+.professor-caption a{font-size:13px;font-weight:700;color:#946b3d;margin-top:8px;text-decoration:underline;text-underline-offset:3px}
+.professor-caption a:hover{color:#10243a}
+
+
+
+
